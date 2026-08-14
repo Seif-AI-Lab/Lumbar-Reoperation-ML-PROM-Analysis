@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated scholarly article when available."
+title: "Lumbar Reoperation ML PROM Analysis"
+type: software
+authors:
+  - given-names: Seifollah
+    family-names: Gholampour
+  - given-names: Maliya
+    family-names: Delawan
+  - given-names: Irina-Mihaela
+    family-names: Matache
+  - given-names: Anthony L.
+    family-names: Asher
+  - given-names: Steven D.
+    family-names: Glassman
+  - given-names: Mladen
+    family-names: Djurasovic
+  - given-names: Mohamad
+    family-names: Bydon
+version: 1.0.0
+abstract: "Analysis code accompanying the manuscript: Machine Learning for Lumbar Reoperation Grading and Prediction With Dynamic Patient-Reported Outcome."
+repository-code: "https://github.com/Seif-AI-Lab/Lumbar-Reoperation-ML-PROM-Analysis"
+keywords:
+  - American Spine Registry
+  - lumbar spine surgery
+  - reoperation
+  - patient-reported outcomes
+  - Oswestry Disability Index
+  - machine learning
+  - LightGBM
+  - SHAP
+  - survival analysis
+  - risk stratification
